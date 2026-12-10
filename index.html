@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniConecta | Plataforma Integral de Movilidad, Talento y Verificación Universitaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN COMPARTIDA (10% Azul Marino + 30% Verde Intermedio) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand" id="btn-home-logo" role="button" tabindex="0">
+        <span class="brand-icon">🎓</span>
+        <div class="brand-text">
+          <h1>UniConecta</h1>
+          <span>Ecosistema Universitario</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <button class="nav-btn active" data-target="view-home">Inicio</button>
+        <button class="nav-btn" data-target="view-movilidad">1. Movilidad</button>
+        <button class="nav-btn" data-target="view-experiencia">2. Experiencia & Tech</button>
+        <button class="nav-btn" data-target="view-disponibilidad">3. Disponibilidad & Verificación</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL (60% Gris Claro de Fondo) -->
+  <main class="main-container">
+
+    <!-- ==========================================
+         VISTA PRINCIPAL (PORTAL DE SEGMENTOS)
+    =========================================== -->
+    <section id="view-home" class="view-section active">
+      <div class="hero-banner">
+        <span class="badge-navy">Plataforma Universitaria Unificada</span>
+        <h2>Conecta según tu movilidad, habilidades tecnológicas y disponibilidad verificada</h2>
+        <p>Selecciona un módulo especializado para acceder a sus herramientas interactivas, mapas de rutas, filtros de talento y validación académica en tiempo real.</p>
+      </div>
+
+      <div class="segments-grid">
+        <!-- Tarjeta Segmento 1 -->
+        <article class="segment-card">
+          <div class="card-header-accent">
+            <span class="step-tag">Módulo 01</span>
+            <span class="segment-icon">🚌</span>
+          </div>
+          <h3>Movilidad Estudiantil</h3>
+          <p>Para estudiantes universitarios con diferente movilidad: transporte público, bicicleta, auto compartido, ruta peatonal o accesibilidad.</p>
+          <ul class="feature-list">
+            <li>✓ Mini mapa interactivo Origen y Destino</li>
+            <li>✓ Cálculo de ruta, tiempo y modalidad</li>
+            <li>✓ Filtro por tipo de movilidad y accesibilidad</li>
+          </ul>
+          <button class="btn-primary open-view-btn" data-target="view-movilidad">Abrir Módulo de Movilidad →</button>
+        </article>
+
+        <!-- Tarjeta Segmento 2 -->
+        <article class="segment-card">
+          <div class="card-header-accent">
+            <span class="step-tag">Módulo 02</span>
+            <span class="segment-icon">💻</span>
+          </div>
+          <h3>Experiencia y Nivel Tecnológico</h3>
+          <p>Directorio dinámico para estudiantes con diferentes niveles de experiencia académica y dominio en herramientas tecnológicas.</p>
+          <ul class="feature-list">
+            <li>✓ Buscador por stack tecnológico y carrera</li>
+            <li>✓ Filtros por nivel (Inicial, Intermedio, Avanzado)</li>
+            <li>✓ Registro en vivo de nuevos perfiles</li>
+          </ul>
+          <button class="btn-primary open-view-btn" data-target="view-experiencia">Abrir Módulo de Experiencia →</button>
+        </article>
+
+        <!-- Tarjeta Segmento 3 -->
+        <article class="segment-card">
+          <div class="card-header-accent">
+            <span class="step-tag">Módulo 03</span>
+            <span class="segment-icon">🛡️</span>
+          </div>
+          <h3>Disponibilidad y Verificación</h3>
+          <p>Gestión de horarios disponibles (mañana, tarde, noche, fines de semana) y verificación oficial de datos universitarios.</p>
+          <ul class="feature-list">
+            <li>✓ Filtro por franja horaria y estado verificado</li>
+            <li>✓ Validador interactivo de matrícula y correo</li>
+            <li>✓ Actualización inmediata de estatus</li>
+          </ul>
+          <button class="btn-primary open-view-btn" data-target="view-disponibilidad">Abrir Módulo de Verificación →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         INTERFAZ 1: MOVILIDAD Y MINI MAPA ORIGEN/DESTINO
+    ===========================================
